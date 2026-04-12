@@ -138,11 +138,6 @@ figcaption {
   font-style: italic;
 }
 
-/* --- Imagenes --- */
-img {
-  max-width: 100%;
-  height: auto;
-}
 
 /* --- Tabla --- */
 table {
@@ -157,19 +152,9 @@ table thead {
   color: #ffffff;
 }
 
-table th {
-  padding: 12px 14px;
-  text-align: left;
-  font-weight: bold;
-}
-
 table td {
   padding: 10px 14px;
   border-bottom: 1px solid #dddddd;
-}
-
-table tbody tr:nth-child(even) {
-  background-color: #eef2fa;
 }
 
 table tbody tr:hover {
@@ -191,7 +176,7 @@ ol li {
 
 /* --- Aside --- */
 aside {
-  background-color: #fff8e1;
+  background-color: #d2b248;
   border-left: 4px solid #c9a227;
   border-radius: 4px;
   padding: 16px 20px;
