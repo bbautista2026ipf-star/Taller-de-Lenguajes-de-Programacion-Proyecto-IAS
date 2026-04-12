@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Instituto de Asistencia Social - Formosa</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!-- Encabezado -->
+    <header>
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5vzpHJ535fHyaacrwnNUzxmEMgxpdwtkB4A&s"
+        alt="Logo IAS"
+        width="80"
+      />
+      <h1>Instituto de Asistencia Social - IAS</h1>
+      <h2>Organismo de Control de Juegos de Azar - Formosa</h2>
+    </header>
+
+    <!-- Navegacion -->
+    <nav id="menu-principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-ias.html">Sobre el IAS</a></li>
+        <li><a href="funciones.html">Funciones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contenido -->
+    <main>
+      <h2>Contacto</h2>
+
+      <!-- Datos de contacto -->
+      <section>
+        <h3>Informacion de Contacto</h3>
+
+        <!-- Ubicacion -->
+        <address>
+          <strong>Direccion:</strong><br />
+          Av. 25 de Mayo 701, Piso 2<br />
+          CP 3600 - Formosa, Provincia de Formosa<br />
+          Argentina<br /><br />
+
+          <strong>Telefonos:</strong><br />
+          (0370) 4-430000<br />
+          (0370) 4-430001<br /><br />
+
+          <strong>Correo electronico:</strong><br />
+          <a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a><br />
+          <a href="mailto:habilitaciones@ias.gob.ar"
+            >habilitaciones@ias.gob.ar</a
+          >
+        </address>
+
+        <!-- Mapa -->
+        <p>
+          <strong>Ubicacion en el mapa:</strong><br />
+          <a
+            href="https://www.bing.com/maps/search?name=Instituto+de+Asistencia+Social&trfc=&mepi=0%7E%7EEmbedded%7ELargeMapLink&FORM=MPSRPL&style=r&q=Instituto+de+Asistencia+Social&ss=id.ypid%3AYN9000x2534261735334827307&ppois=-26.182449340820312_-58.16495132446289_Instituto+de+Asistencia+Social&cp=-26.190342%7E-58.168852&lvl=14.5"
+          >
+            Ver ubicacion en Google Maps
+          </a>
+        </p>
+        <img
+          src="https://www.bing.com/maps/geoplat/REST/v1/Imagery/Map/RoadVibrant/-26.182449,-58.164951/15?ms=323,200&sv=9.46&ml=Basemap,LandCover,Landmarks&key=AnTcaqBi2ypp0xI-OZNi4W_ik2KhjgpqioTAtXLC8GzkMBQRMlyxvxyTnd5b73im&c=es-ES&ur=ar&fmt=jpeg&od=2&shading=hill&logo=n&da=ro&pp=-26.182449,-58.164951;dfp.ss;Instituto+de+Asistencia+Social"
+          alt="Mapa de ubicacion de la sede central del IAS en Formosa"
+          width="480"
+        />
+      </section>
+
+      <!--
+            Formulario: consultas
+            Permite al usuario enviar consultas al IAS
+        -->
+      <form id="formulario-contacto" action="#" method="post">
+        <h2>Formulario de Consulta</h2>
+
+        <!-- Nombre -->
+        <div class="grupo-campo">
+          <label for="nombre">Nombre y Apellido *</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ingrese su nombre completo"
+            required
+          />
+        </div>
+
+        <!-- Email -->
+        <div class="grupo-campo">
+          <label for="email">Correo Electronico *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ejemplo@correo.com"
+            required
+          />
+        </div>
+
+        <!-- Telefono -->
+        <div class="grupo-campo">
+          <label for="telefono">Telefono</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="(0370) 4-000000"
+          />
+        </div>
+
+        <!-- Motivo -->
+        <div class="grupo-campo">
+          <label for="motivo">Motivo de Consulta *</label>
+          <select id="motivo" name="motivo" required>
+            <option value="">-- Seleccione un motivo --</option>
+            <option value="habilitacion">Habilitaciones y licencias</option>
+            <option value="fiscalizacion">Fiscalizacion</option>
+            <option value="juego-responsable">Juego responsable</option>
+            <option value="denuncia">Denuncia</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <!-- Mensaje -->
+        <div class="grupo-campo">
+          <label for="mensaje">Mensaje *</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Describa su consulta con el mayor detalle posible"
+            required
+          ></textarea>
+        </div>
+
+        <!-- Enviar -->
+        <button type="submit" class="btn-enviar">Enviar Consulta</button>
+      </form>
+
+      <!-- Horarios extendidos -->
+      <details>
+        <summary>Horarios de Atencion Extendidos</summary>
+        <p>
+          Ademas del horario regular de lunes a viernes de 8:00 a 14:00 hs, el
+          IAS ofrece los siguientes horarios especiales:
+        </p>
+        <ul>
+          <li>
+            <strong>Atencion al Publico:</strong> Lunes a viernes 8:00 - 13:00
+            hs
+          </li>
+          <li>
+            <strong>Mesa de Entradas:</strong> Lunes a viernes 7:30 - 13:30 hs
+          </li>
+          <li>
+            <strong>Guardia Fiscalizacion:</strong> Las 24 horas, todos los dias
+          </li>
+          <li>
+            <strong>Programa Juego Responsable:</strong> Lunes a viernes 8:00 -
+            18:00 hs
+          </li>
+        </ul>
+      </details>
+    </main>
+
+    <!-- Pie -->
+    <footer>
+      <p>
+        &copy; 2026 Instituto de Asistencia Social - IAS | Provincia de Formosa
+      </p>
+      <p>Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
