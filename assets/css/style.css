@@ -83,13 +83,13 @@ header h2 {
 }
 
 nav ul {
-  list-style-type: none;
+  list-style: none;
   display: flex;
-  gap: 0;
+  justify-content: space-around;
 }
 
 nav ul li a {
-  display: block;
+  display: inline-block;
   color: #ffffff;
   padding: 14px 20px;
   font-weight: bold;
@@ -191,20 +191,20 @@ aside {
   font-size: 0.95em;
 }
 
-/* --- Formulario --- */
-#formulario-contacto {
-  background-color: #ffffff;
-  border: 1px solid #cccccc;
-  border-radius: 6px;
-  padding: 28px;
-  margin-bottom: 24px;
-}
-
-#formulario-contacto h2 {
-  margin-bottom: 20px;
-}
-
 /* --- Campos --- */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #aaaaaa;
+  border-radius: 4px;
+  font-size: 0.95em;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fafafa;
+  margin-bottom: 4px;
+}
+
 input[type="text"],
 input[type="email"],
 input[type="tel"] {
@@ -229,6 +229,7 @@ select {
   background-color: #fafafa;
   margin-bottom: 4px;
 }
+
 
 /* --- Focus --- */
 input:focus,
