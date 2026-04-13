@@ -191,24 +191,25 @@ aside {
   font-size: 0.95em;
 }
 
+/* --- FORMULARIO--- */
+
+#formulario-contacto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #ffffff; 
+  border: 1px solid #cccccc;   
+  border-radius: 6px;          
+  padding: 28px;              
+  margin-bottom: 24px;   
+}
+
+
 /* --- Campos --- */
 input[type="text"],
 input[type="email"],
 input[type="tel"] {
-  width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #aaaaaa;
-  border-radius: 4px;
-  font-size: 0.95em;
-  font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #fafafa;
-  margin-bottom: 4px;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="tel"] {
-  width: 100%;
+  width: calc(50% - 8px);
   padding: 10px 12px;
   border: 1px solid #aaaaaa;
   border-radius: 4px;
@@ -243,6 +244,7 @@ select:focus {
 
 /* --- Label --- */
 label {
+  width: 100%;
   display: block;
   font-weight: bold;
   color: #003082;
