@@ -110,10 +110,10 @@ nav ul li a:hover {
   text-decoration: none;
 }
 /* --- Main --- */
-main {
-  max-width: 960px;
-  margin: 30px auto;
-  padding: 0 20px;
+main ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
 /* --- Seccion --- */
