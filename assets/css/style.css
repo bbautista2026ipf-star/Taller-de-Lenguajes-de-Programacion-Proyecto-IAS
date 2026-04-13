@@ -23,6 +23,13 @@ h3 {
   min-height: 100vh;
 }
 
+/* Grid para el contenedor principal de la página
+   - display: grid activa el modo grid en el div que envuelve todo el contenido
+   - grid-template-rows define 4 filas: header, nav, main y footer, donde main crece con 1fr
+   - min-height: 100vh asegura que la página ocupe al menos toda la altura de la ventana
+*/
+
+
 h1 {
   font-size: 2em;
 }
@@ -88,6 +95,13 @@ nav ul {
   justify-content: space-around;
 }
 
+/* Flexbox para el menú de navegación
+   - display: flex activa el modo flexbox en la lista del nav
+   - justify-content: space-around distribuye los ítems con espacio igual alrededor de cada uno
+   - list-style: none elimina los puntos de la lista
+*/
+
+
 nav ul li a {
   display: inline-block;
   color: #ffffff;
@@ -115,6 +129,12 @@ main ul {
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
+
+/* Grid para la lista de funciones dentro del contenido principal
+   - display: grid activa el modo grid en los ul dentro de main
+   - grid-template-columns: 1fr 1fr crea 2 columnas de igual tamaño
+   - gap: 20px establece un espacio de 20px entre los elementos de la grilla
+*/
 
 /* --- Seccion --- */
 section {
@@ -203,6 +223,13 @@ aside {
   padding: 28px;              
   margin-bottom: 24px;   
 }
+
+/* Flexbox para el formulario de contacto
+   - display: flex activa el modo flexbox en el contenedor del formulario
+   - flex-wrap: wrap permite que los campos pasen a la siguiente línea automáticamente
+   - gap: 15px establece un espacio de 15px entre todos los campos del formulario
+*/
+
 
 
 /* --- Campos --- */
@@ -354,6 +381,14 @@ footer {
   margin-top: 40px;            
   border-top: 4px solid #c9a227; 
 }
+
+/* Flexbox para el pie de página
+   - display: flex activa el modo flexbox en el footer
+   - flex-direction: column apila el contenido verticalmente, uno debajo del otro
+   - align-items: center centra todo el contenido horizontalmente
+*/
+
+
 
 /* --- Footer parrafos --- */
 footer p {
